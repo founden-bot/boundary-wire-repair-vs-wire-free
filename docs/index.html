@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boundary Wire Failed? Repair vs Switch to Wire-Free (2027 Guide)</title>
+  <meta name="description" content="5-minute robot mower loop fault diagnostic checklist and 7-country repair-vs-wire-free decision matrix under CC BY 4.0." />
+  <style>
+    :root { --bg:#fafafa; --card:#ffffff; --ink:#171717; --muted:#525252; --border:#e5e5e5; --accent:#b7f300; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:920px; margin:0 auto; padding:32px 20px 64px; }
+    h1 { font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.2; margin:0 0 12px; }
+    h2 { font-size:1.25rem; margin:32px 0 12px; }
+    p.lede { color:var(--muted); max-width:68ch; margin:0 0 20px; }
+    .cta-bar { display:flex; flex-wrap:wrap; gap:10px; margin:20px 0 28px; }
+    .btn { display:inline-block; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:500; font-size:0.92rem; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn-primary { background:var(--accent); border-color:#9fd100; color:#111; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px 20px; margin-bottom:16px; }
+    table { width:100%; border-collapse:collapse; font-size:0.9rem; background:var(--card); }
+    th, td { padding:10px 12px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; }
+    th { background:#f5f5f5; font-size:0.78rem; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:14px; background:var(--card); }
+    ol { padding-left:20px; }
+    li { margin-bottom:10px; }
+    footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--border); font-size:0.84rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Boundary wire failed? Repair vs switch to a wire-free robot mower</h1>
+  <p class="lede">Open CC BY 4.0 troubleshooting checklist and 3-year repair-vs-replace comparison for Husqvarna Automower, Worx Landroid, Gardena Sileno, Robomow, and other wired robot mower owners. Verified December 31, 2026.</p>
+
+  <div class="cta-bar">
+    <a class="btn btn-primary" href="https://bestrobotmower.co/boundary-wire-failed?utm_source=gh-pages-wb&utm_medium=tool&utm_campaign=wirebreak">Open Interactive 7-Country Calculator &amp; Live Stock</a>
+    <a class="btn" href="https://bestrobotmower.co/boundary-wire-failed?market=au&utm_source=gh-pages-wb&utm_medium=tool&utm_campaign=wirebreak">Australia (AUD)</a>
+    <a class="btn" href="https://bestrobotmower.co/boundary-wire-failed?market=uk&utm_source=gh-pages-wb&utm_medium=tool&utm_campaign=wirebreak">UK (GBP)</a>
+    <a class="btn" href="https://bestrobotmower.co/boundary-wire-failed?market=de&utm_source=gh-pages-wb&utm_medium=tool&utm_campaign=wirebreak">DE/AT (EUR)</a>
+    <a class="btn" href="https://bestrobotmower.co/api/dataset/boundary-wire-repair.csv">Download CSV</a>
+  </div>
+
+  <div class="card">
+    <h2>5-minute diagnostic check before spending money</h2>
+    <ol>
+      <li><strong>Check base terminals (2 min):</strong> Unplug AL/AR (or red/black clips on Worx), check for green corrosion, trim 1 cm fresh copper, and re-seat.</li>
+      <li><strong>2-metre short test loop (3 min):</strong> Wire a 2 m scrap loop straight across Left and Right terminals. Solid green means the dock works and the break is in the yard; blinking blue/red means the charging board or power supply failed.</li>
+      <li><strong>Swap guide wire G1 (2 min):</strong> On Husqvarna/Gardena, swap AL with G1 to isolate which half of the loop broke.</li>
+      <li><strong>Multimeter ohm check (2 min):</strong> 2 to 20 ohms is normal. Infinite (OL) is a full break; 30 to 500+ ohms is a corroded partial break or waterlogged splice.</li>
+      <li><strong>Trace and seal:</strong> Use an AM radio (~600 kHz static) or a $35 to $50 tone tracer. Repair only with 3M Scotchlok 314 gel connectors or solder plus adhesive heat shrink.</li>
+    </ol>
+  </div>
+
+  <h2>Repair vs replace decision matrix</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Scenario</th><th>Mower age</th><th>3-yr repair est. (US)</th><th>Verdict</th><th>Navigation rule</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>First known spade/edger cut</td><td>1 to 2 years</td><td>$45 DIY / $185 dealer</td><td><strong>Repair now</strong></td><td>Keep existing wire</td></tr>
+        <tr><td>Single break under dense trees</td><td>1 to 3 years</td><td>$45 DIY / $185 dealer</td><td><strong>Repair now</strong></td><td>Keep wire (or 3D LiDAR later)</td></tr>
+        <tr><td>2nd or 3rd break (aerator / frost)</td><td>3 to 5 years</td><td>$480 to $765</td><td><strong>Borderline</strong></td><td>RTK + Vision ($769 to $1,199 US)</td></tr>
+        <tr><td>Brittle wire / full loop re-lay needed</td><td>3 to 5 years</td><td>$890 to $1,075</td><td><strong>Replace with wire-free</strong></td><td>RTK + Vision or LiDAR + Vision</td></tr>
+        <tr><td>Mystery intermittent loop fault</td><td>6+ years</td><td>$850 to $1,220</td><td><strong>Replace with wire-free</strong></td><td>LiDAR + RTK + Vision or LiDAR</td></tr>
+        <tr><td>Corroded loop under heavy trees</td><td>5+ years</td><td>$950 to $1,430</td><td><strong>Replace with wire-free</strong></td><td>Satellite-free 3D LiDAR + Vision</td></tr>
+        <tr><td>Wire breaks + slipping on 45% to 80% slope</td><td>4+ years</td><td>$765 to $1,430</td><td><strong>Replace with wire-free</strong></td><td>AWD Wire-Free (70% to 80% rated)</td></tr>
+        <tr><td>Front &amp; back zones across driveway</td><td>4+ years</td><td>$950 to $1,650</td><td><strong>Replace with wire-free</strong></td><td>RTK + Vision or 3D LiDAR multi-zone</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    Published by <a href="https://bestrobotmower.co/boundary-wire-failed?utm_source=gh-pages-wb&utm_medium=tool&utm_campaign=wirebreak">BestRobotMower.co</a> under CC BY 4.0. Some of the links on BestRobotMower.co are from our partners. We might earn a commission if you click one.
+  </footer>
+</main>
+</body>
+</html>
